@@ -1,0 +1,108 @@
+/* ── Order form inside modal ── */
+.orderForm { display: flex; flex-direction: column; gap: 14px; max-height: 75vh; overflow-y: auto; padding-right: 2px; }
+
+.itemsLabel {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  font-size: 12px;
+  font-weight: 500;
+  color: var(--text-muted);
+  text-transform: uppercase;
+  letter-spacing: .05em;
+}
+
+.addRow {
+  background: none;
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  color: var(--accent);
+  font-size: 12px;
+  font-weight: 500;
+  padding: 4px 12px;
+  cursor: pointer;
+  font-family: var(--font-body);
+  transition: all 0.15s;
+}
+.addRow:hover { background: var(--accent-glow); border-color: var(--accent); }
+
+/* ── Individual product row ── */
+.itemRow {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  background: var(--bg);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-sm);
+  padding: 10px 12px;
+}
+
+.itemSelect {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex: 1;
+  min-width: 0;
+}
+/* FIX: select fills available space */
+.itemSelect select { flex: 1; min-width: 0; }
+
+.qtyInput {
+  width: 72px;
+  flex-shrink: 0;
+  background: var(--bg-card);
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  padding: 7px 10px;
+  color: var(--text);
+  font-size: 13px;
+  font-family: var(--font-body);
+  outline: none;
+  text-align: center;
+  transition: border-color 0.15s;
+}
+.qtyInput:focus { border-color: var(--accent); }
+
+.removeRow {
+  background: none;
+  border: none;
+  color: var(--text-dim);
+  font-size: 13px;
+  padding: 4px 6px;
+  cursor: pointer;
+  border-radius: 4px;
+  flex-shrink: 0;
+  font-family: var(--font-body);
+  transition: color 0.15s;
+}
+.removeRow:hover { color: var(--red); }
+
+/* ── Total summary bar ── */
+.summary {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: var(--accent-glow);
+  border: 1px solid var(--accent);
+  border-radius: var(--radius-sm);
+  padding: 12px 16px;
+}
+.summaryLabel { font-size: 13px; color: var(--text-muted); }
+.summaryTotal {
+  font-family: var(--font-display);
+  font-size: 22px;
+  color: var(--accent);
+}
+
+/* ── Order list chips ── */
+.itemList { display: flex; flex-wrap: wrap; gap: 4px; }
+.itemChip {
+  background: var(--bg-hover);
+  border: 1px solid var(--border);
+  border-radius: 4px;
+  font-size: 11px;
+  color: var(--text-dim);
+  padding: 2px 6px;
+  font-family: monospace;
+  white-space: nowrap;
+}

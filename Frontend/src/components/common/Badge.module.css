@@ -1,0 +1,12 @@
+.badge {
+  display: inline-flex;
+  align-items: center;
+  font-size: 11px;
+  font-weight: 500;
+  padding: 3px 9px;
+  border-radius: 99px;
+  letter-spacing: .03em;
+}
+.in { background: var(--green-bg); color: var(--green); }
+.low { background: var(--yellow-bg); color: var(--yellow); }
+.out { background: var(--red-bg); color: var(--red); }
